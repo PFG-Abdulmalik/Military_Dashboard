@@ -1,0 +1,33 @@
+{
+  "geojson": {
+    "type": "FeatureCollection",
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "name": "Test Military Base"
+        },
+        "geometry": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [-77.1, 38.8],
+              [-77.0, 38.8],
+              [-77.0, 38.9],
+              [-77.1, 38.9],
+              [-77.1, 38.8]
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  "bbox": {
+    "minLon": -77.1,
+    "maxLon": -77.0,
+    "minLat": 38.8,
+    "maxLat": 38.9
+  },
+  "satellite": "all",
+  "dateRange": "week"
+}

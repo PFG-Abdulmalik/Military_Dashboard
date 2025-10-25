@@ -1,0 +1,24 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Test Military Base",
+        "description": "Sample Area of Interest for satellite data search"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [-77.1, 38.8],
+            [-77.0, 38.8],
+            [-77.0, 38.9],
+            [-77.1, 38.9],
+            [-77.1, 38.8]
+          ]
+        ]
+      }
+    }
+  ]
+}
